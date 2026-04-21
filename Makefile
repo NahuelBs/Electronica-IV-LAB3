@@ -7,6 +7,7 @@ OBJ_FILES = $(patsubst $(SRC_DIR)/%.c, $(OBJ_DIR)/%.o,$(SRC_FILES))
 
 all: $(BIN_DIR) $(OBJ_DIR) $(OBJ_FILES)
 	gcc -o $(BIN_DIR)/a.out $(OBJ_FILES)
+	./$(BIN_DIR)/a.out
 
 $(BIN_DIR) $(OBJ_DIR):
 	mkdir -p $@

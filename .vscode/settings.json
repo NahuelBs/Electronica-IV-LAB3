@@ -1,5 +1,10 @@
 {
     "editor.formatOnSave": true,
     "editor.defaultFormatter": "ms-vscode.cpptools",
-    "C_Cpp.clang_format_style": "file"
+    "C_Cpp.clang_format_style": "file",
+    "files.associations": {
+        "*.vhd": "vhdl",
+        "alumno.h": "c",
+        "string.h": "c"
+    }
 }
