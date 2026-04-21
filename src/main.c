@@ -5,7 +5,7 @@
 
 int main(void) {
 
-  alumno_t alumno = AlumnoCrear("Nahuel Ernesto","Blanco Suarez", 42365688);
+  alumno_t alumno = AlumnoCrear("Nahuel Ernesto", "Blanco Suarez", 42365688);
 
   char resultado[BUFFER_SIZE];
   int retorno = AlumnoSerializar(alumno, resultado, BUFFER_SIZE);
